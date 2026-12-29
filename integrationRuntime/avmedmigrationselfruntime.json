@@ -1,0 +1,6 @@
+{
+	"name": "avmedmigrationselfruntime",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

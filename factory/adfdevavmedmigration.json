@@ -1,0 +1,16 @@
+{
+	"name": "adfdevavmedmigration",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "54a8e6a2-3b28-4860-b5e8-2e2165d7d67d",
+		"tenantId": "3da37280-a416-4cdb-b491-61af120481af"
+	}
+}

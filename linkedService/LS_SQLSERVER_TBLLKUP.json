@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQLSERVER_TBLLKUP",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-LP0BDGF\\SQLEXPRESS",
+			"database": "SqlMigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "Windows",
+			"userName": "DESKTOP-LP0BDGF\\Admin",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI5ZWNkMjc4Mi03YmY0LTRjYzctOTg5YS00Mzc1MWM3ZTgwZTIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "avmedmigrationselfruntime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
