@@ -549,9 +549,15 @@
 						"type": "SecureString",
 						"value": "[parameters('ADLS_SQL_TO_PARQUET_accountKey')]"
 					}
+				},
+				"connectVia": {
+					"referenceName": "avmedmigrationselfruntime",
+					"type": "IntegrationRuntimeReference"
 				}
 			},
-			"dependsOn": []
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/integrationRuntimes/avmedmigrationselfruntime')]"
+			]
 		},
 		{
 			"name": "[concat(parameters('factoryName'), '/LS_LKUP_MAX_VALUE')]",
