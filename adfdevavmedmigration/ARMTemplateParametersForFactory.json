@@ -42,7 +42,7 @@
 			"value": "DESKTOP-LP0BDGF\\Admin"
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
-			"value": "DESKTOP-LP0BDGF\\SQLEXPRESS"
+			"value": "localhost\\SQLEXPRESS"
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
 			"value": "SqlMigration"

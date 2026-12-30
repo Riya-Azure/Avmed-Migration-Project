@@ -61,7 +61,7 @@
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
 			"type": "string",
-			"defaultValue": "DESKTOP-LP0BDGF\\SQLEXPRESS"
+			"defaultValue": "localhost\\SQLEXPRESS"
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
 			"type": "string",
@@ -231,7 +231,7 @@
 					"server": "[parameters('LS_SQLSERVER_TBLLKUP_properties_typeProperties_server')]",
 					"database": "[parameters('LS_SQLSERVER_TBLLKUP_properties_typeProperties_database')]",
 					"encrypt": "optional",
-					"trustServerCertificate": false,
+					"trustServerCertificate": true,
 					"authenticationType": "Windows",
 					"userName": "[parameters('LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName')]",
 					"password": {
@@ -600,7 +600,8 @@
 								"referenceName": "DS_SQLSERVER_TBLLKUP",
 								"type": "DatasetReference",
 								"parameters": {}
-							}
+							},
+							"firstRowOnly": false
 						}
 					},
 					{
@@ -684,8 +685,7 @@
 						"frequency": "Day",
 						"interval": 1,
 						"startTime": "2026-12-30T17:05:00",
-						"timeZone": "India Standard Time",
-						"schedule": {}
+						"timeZone": "India Standard Time"
 					}
 				}
 			},

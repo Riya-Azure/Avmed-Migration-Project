@@ -57,7 +57,7 @@
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
 			"type": "string",
-			"defaultValue": "DESKTOP-LP0BDGF\\SQLEXPRESS"
+			"defaultValue": "localhost\\SQLEXPRESS"
 		},
 		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
 			"type": "string",
