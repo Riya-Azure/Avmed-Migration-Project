@@ -5,13 +5,13 @@
 		"annotations": [],
 		"type": "SqlServer",
 		"typeProperties": {
-			"server": "DESKTOP-LP0BDGF\\SQLEXPRESS",
+			"server": "localhost\\SQLEXPRESS",
 			"database": "SqlMigration",
 			"encrypt": "optional",
 			"trustServerCertificate": true,
 			"authenticationType": "Windows",
 			"userName": "DESKTOP-LP0BDGF\\Admin",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIyMjcyMWE2ZS1iOGU3LTRkZDYtYjAzYS0yZGU4ZmQ2NjM0YmQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI3NTBiOGFjNi02Yzc3LTRkOWMtYTcxNi03OWYwYmMxN2FkZmYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "avmedmigrationselfruntime",
