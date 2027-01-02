@@ -683,7 +683,7 @@
 					"recurrence": {
 						"frequency": "Day",
 						"interval": 1,
-						"startTime": "2027-01-02T17:35:00",
+						"startTime": "2027-01-02T18:35:00",
 						"timeZone": "India Standard Time",
 						"schedule": {}
 					}
